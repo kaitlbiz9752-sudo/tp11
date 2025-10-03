@@ -1,0 +1,4 @@
+Bonjour
+Ceci est un test
+Java TP Files
+Nombre total de lignes copiées : 3
